@@ -3,13 +3,12 @@ import java.util.Scanner;
 public class Initialize {
     public static void main(String[] args) {
 
+
        // 1 st way to initialize an array
-        
         int[] arr = {10, 20, 30, 40, 50};
 
        
         // 2nd way to initialize an array
-
         int[] arr2 = new int[5];
 
         arr2[0] = 5;
@@ -19,7 +18,6 @@ public class Initialize {
         arr2[4] = 25;
 
         // 3rd way to initialize an array using user input
-        
         int[] arr3 = new int[5];
         for (int i = 0; i < arr3.length; i++) {
             Scanner scanner = new Scanner(System.in);
