@@ -13,7 +13,6 @@ public class Find_Duplicate_Element {
             for (int j = i + 1; j < arr.length; j++) {
                 if (arr[i] == arr[j]) {
                     System.out.println(arr[i]);
-                    break; // To avoid printing the same duplicate multiple times
                 }
             }
         }

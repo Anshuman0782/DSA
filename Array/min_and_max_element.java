@@ -4,7 +4,7 @@ public class min_and_max_element {
     public static void main(String[] args) {
 
         int[] arr = new int[5];
-        for (int i =0; i < arr.length; i++){
+        for (int i = 0; i < arr.length; i++){
             Scanner scanner = new Scanner(System.in);
             System.out.print("Enter value for arr[" + i + "]: ");   
             arr[i] = scanner.nextInt();
